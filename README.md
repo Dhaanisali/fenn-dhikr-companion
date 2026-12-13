@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="#install"><b>Install</b></a>
+  <a href="https://github.com/Dhaanisali/fenn-dhikr-companion/releases/latest"><b>Download for Windows</b></a>
   &nbsp;·&nbsp;
   <a href="#a-quick-look">Features</a>
   &nbsp;·&nbsp;
@@ -34,7 +34,7 @@ The default shortcut is **Ctrl+Alt+J**. Use the gear icon to change the key comb
 
 ## Install
 
-Use **Fenn 0.7 or newer on x64 Windows**. If you have a packaged plugin ZIP, drop it onto the Fenn notch and confirm installation. To install from this checkout, build the release executable and put `dhikr-companion.exe` and `plugin.toml` together in `%APPDATA%\Fenn\plugins\dhikr-companion`, then restart Fenn.
+Use **Fenn 0.7 or newer on x64 Windows**. Download the Windows plugin ZIP from the [latest release](https://github.com/Dhaanisali/fenn-dhikr-companion/releases/latest), drop it onto the Fenn notch, and confirm installation. To install from this checkout, build the release executable and put `dhikr-companion.exe` and `plugin.toml` together in `%APPDATA%\Fenn\plugins\dhikr-companion`, then restart Fenn.
 
 When upgrading from an earlier version, keep the existing Fenn plugin data folder so your counts, goals, language, and shortcut carry over.
 
