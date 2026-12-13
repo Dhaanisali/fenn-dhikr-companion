@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/poster.png" width="440" alt="Dhikr Companion pixel-art poster showing the counter, guided mode, daily hadith, translations, shortcuts, and Hijri calendar">
+  <img src="docs/poster-landscape.png" width="900" alt="Dhikr Companion pixel-art poster showing the counter, guided mode, daily hadith, translations, shortcuts, and Hijri calendar">
 </p>
 
 <p align="center">
