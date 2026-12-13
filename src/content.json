@@ -1,0 +1,157 @@
+{
+  "phrases": [
+    [
+      "SubhanAllah",
+      "سُبْحَانَ اللَّهِ",
+      "Glory be to Allah"
+    ],
+    [
+      "Alhamdulillah",
+      "الْحَمْدُ لِلَّهِ",
+      "Praise be to Allah"
+    ],
+    [
+      "Allahu Akbar",
+      "اللَّهُ أَكْبَرُ",
+      "Allah is the Greatest"
+    ],
+    [
+      "Astaghfirullah",
+      "أَسْتَغْفِرُ اللَّهَ",
+      "I seek Allah’s forgiveness"
+    ],
+    [
+      "La ilaha illa Allah",
+      "لَا إِلَٰهَ إِلَّا اللَّهُ",
+      "There is no god but Allah"
+    ]
+  ],
+  "goals": [
+    {
+      "goal": 0,
+      "label": "Unlimited",
+      "width": 82,
+      "tint": "#D7BDFF",
+      "shade": "#382451",
+      "active": "#613A93"
+    },
+    {
+      "goal": 100,
+      "label": "100",
+      "width": 48,
+      "tint": "#FFDA92",
+      "shade": "#493519",
+      "active": "#765312"
+    },
+    {
+      "goal": 99,
+      "label": "99",
+      "width": 44,
+      "tint": "#A9D5FF",
+      "shade": "#203B56",
+      "active": "#285B90"
+    },
+    {
+      "goal": 33,
+      "label": "33",
+      "width": 44,
+      "tint": "#96F0DA",
+      "shade": "#163C36",
+      "active": "#0C6759"
+    }
+  ],
+  "readings": [
+    [
+      "5507",
+      "Two beloved phrases",
+      "Glorifying and praising Allah takes little effort and carries great weight.",
+      "There are two words that are light on the tongue, heavy on the scale, and dear to the Most Merciful",
+      "سُبْحَانَ اللهِ الْعَظِيمِ، سُبْحَانَ اللهِ وَبِحَمْدِهِ"
+    ],
+    [
+      "66541",
+      "Remember Allah often",
+      "The Prophet ﷺ encouraged keeping the remembrance of Allah constantly on the tongue.",
+      "Keep your tongue moist with the remembrance of Allah",
+      "لَا يَزَالُ لِسَانُكَ رَطْبًا مِنْ ذِكْرِ اللَّهِ"
+    ],
+    [
+      "5348",
+      "Small acts of kindness",
+      "Even greeting someone with a cheerful face is a good deed worth doing.",
+      "Do not belittle any good deed, even if it be meeting your brother with a cheerful face",
+      "لَا تَحْقِرَنَّ مِنَ الْمَعْرُوفِ شَيْئًا، وَلَوْ أَنْ تَلْقَى أَخَاكَ بِوَجْهٍ طَلْقٍ"
+    ],
+    [
+      "5866",
+      "Make things easy",
+      "The Prophet ﷺ encouraged making things easier for people and giving them good news.",
+      "Make matters easy and do not make them difficult",
+      "يَسِّرُوا وَلَا تُعَسِّرُوا، وَبَشِّرُوا وَلَا تُنَفِّرُوا"
+    ]
+  ],
+  "languages": [
+    [
+      "en",
+      "English"
+    ],
+    [
+      "ur",
+      "اردو"
+    ],
+    [
+      "hi",
+      "हिन्दी"
+    ],
+    [
+      "ml",
+      "മലയാളം"
+    ],
+    [
+      "ta",
+      "தமிழ்"
+    ],
+    [
+      "bn",
+      "বাংলা"
+    ],
+    [
+      "id",
+      "Indonesia"
+    ],
+    [
+      "tr",
+      "Türkçe"
+    ],
+    [
+      "fr",
+      "Français"
+    ],
+    [
+      "es",
+      "Español"
+    ]
+  ],
+  "menu": [
+    {
+      "id": "open:counter",
+      "label": "Open dhikr in notch",
+      "icon": "moon-stars"
+    },
+    {
+      "id": "open:reading",
+      "label": "Open today’s hadith",
+      "icon": "book-open"
+    },
+    {
+      "id": "open:settings",
+      "label": "Settings",
+      "icon": "gear"
+    },
+    {
+      "id": "taskbar:hide",
+      "label": "Hide from taskbar",
+      "icon": "eye-slash"
+    }
+  ]
+}
