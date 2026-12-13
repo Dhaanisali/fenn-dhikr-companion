@@ -1,31 +1,73 @@
-# Dhikr Companion for Fenn
+<p align="center">
+  <img src="docs/poster.png" width="440" alt="Dhikr Companion pixel-art poster showing the counter, guided mode, daily hadith, translations, shortcuts, and Hijri calendar">
+</p>
 
-Dhikr Companion is a Windows Fenn plugin with a saved counter, a guided 33–33–34 round, and a daily HadeethEnc reading. The Rust edition runs as one Windows executable with a built-in global shortcut listener.
+<p align="center">
+  Count dhikr and read a daily hadith from Fenn's notch and taskbar.
+  <br>
+  <b>v2.0.0 · Native Rust · x64 Windows</b>
+</p>
 
-## Install and use
+<p align="center">
+  <a href="#install"><b>Install</b></a>
+  &nbsp;·&nbsp;
+  <a href="#a-quick-look">Features</a>
+  &nbsp;·&nbsp;
+  <a href="#build-and-test">Build from source</a>
+</p>
 
-Use Fenn 0.7 or newer on x64 Windows. Drop the release ZIP onto the notch and confirm the install, or copy the folder into the Fenn plugins directory as `dhikr-companion` and restart Fenn. The manifest runs `dhikr-companion.exe` directly. Node.js and a separate shortcut helper are unnecessary at runtime.
+## Why you'll like it
 
-The existing plugin ID and save format carry over counts, goals, language, taskbar preferences, and the global shortcut. The counter page, 2×1 and 2×2 notch tiles, and taskbar popup share the same count. The gear opens settings for the taskbar, the quick-count buttons, and the customizable shortcut. The default shortcut is **Ctrl+Alt+J**.
+- **Keep your place.** Counts are saved separately for five dhikr phrases. Each phrase shows its Arabic wording and English meaning.
+- **Choose your pace.** Set a goal of 33, 99, or 100, count without a limit, or follow a guided 33–33–34 round. Undo an accidental tap or reset a count.
+- **Count from anywhere.** Use the notch, taskbar, or a global shortcut. Change the shortcut and toggle taskbar visibility in the plugin's settings.
+- **Read a daily hadith.** See the original Arabic with one of ten translation options from HadeethEnc. Cached readings and bundled excerpts are available offline.
+- **See the Hijri date.** The footer shows the local Hijri date and either the Ramadan countdown or the current day of Ramadan.
 
-The Hadith page shows the original Arabic with a choice of ten translations. Offline excerpts are available and today's fetched translations are cached. The small footer below the Hadith button uses the local date and the Umm al-Qura calendar. Local moon sightings can differ.
+## A quick look
 
-## Build from source
+| Dhikr counter | Hadith of the day | Quick access |
+| --- | --- | --- |
+| Free Count and guided 33–33–34 share a saved counter across Fenn. | Open the Hadith page to switch translations or visit the original source. | The 2×1 and 2×2 notch tiles, taskbar controls, and shortcut all use the same count. |
 
-Use the stable Rust MSVC toolchain, the MSVC C++ build tools, and Windows SDK. From this directory, run:
+The default shortcut is **Ctrl+Alt+J**. Use the gear icon to change the key combination or turn quick-count controls on or off.
+
+## Install
+
+Use **Fenn 0.7 or newer on x64 Windows**. If you have a packaged plugin ZIP, drop it onto the Fenn notch and confirm installation. To install from this checkout, build the release executable and put `dhikr-companion.exe` and `plugin.toml` together in `%APPDATA%\Fenn\plugins\dhikr-companion`, then restart Fenn.
+
+When upgrading from an earlier version, keep the existing Fenn plugin data folder so your counts, goals, language, and shortcut carry over.
+
+## Privacy
+
+Fenn stores counts and settings on your computer. HadeethEnc receives the requested hadith ID and translation language. The Hijri footer uses your local date and the Umm al-Qura calendar. Local moon sightings can differ.
+
+## Build and test
+
+<details>
+<summary>Windows build instructions and source layout</summary>
+
+Use the stable Rust MSVC toolchain, Visual Studio C++ Build Tools, and the Windows SDK.
 
 ```powershell
 cargo build --release --locked
+node tests/protocol.cjs
 ```
 
-Copy `target/release/dhikr-companion.exe` beside `plugin.toml` when preparing a release.
+The release executable is at `target/release/dhikr-companion.exe`. The protocol test checks state migration, the guided round, undo, Fenn views, translations navigation, and saved settings. The optional `node tests/windows-live.cjs` check uses live HTTPS and temporarily registers test shortcuts. Node.js is used for development checks.
 
-- `src/main.rs` handles state migration and persistence, the Fenn message loop, and counter and settings actions.
-- `src/views.rs` emits the Fenn tile, page, bar, preview, and popup.
-- `src/platform.rs` handles Windows global shortcut registration, HTTPS with WinHTTP, and the Hijri calendar.
-- `src/content.json` contains the five phrases, goal presets, and the four rotating Hadith entries.
-- `tests/protocol.cjs` and `tests/windows-live.cjs` are optional Node-based development checks. The latter uses live HTTPS and temporarily registers test shortcuts. Run them from the crate root after building. The plugin itself does not use Node.
+| File | Role |
+| --- | --- |
+| `plugin.toml` | Fenn plugin manifest |
+| `src/main.rs` | Counter, settings, state migration, and Fenn message loop |
+| `src/views.rs` | Counter and hadith pages, notch tiles, and taskbar views |
+| `src/platform.rs` | Windows shortcut registration, HTTPS, and Hijri dates |
+| `src/content.json` | Dhikr phrases, goals, and rotating hadith entries |
 
-HadeethEnc receives only the requested entry ID and language. Fenn stores counts and settings locally in its plugin data directory.
+</details>
 
-[HadeethEnc](https://hadeethenc.com/en/home) · [MyTasbih](https://mytasbih.com/) · [Fenn plugin docs](https://fenn.click/docs)
+## Credits
+
+Made by **Dhaanis Ali**.
+
+[Fenn plugin docs](https://fenn.click/docs) · [HadeethEnc](https://hadeethenc.com/en/home) · [MyTasbih](https://mytasbih.com/)
