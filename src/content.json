@@ -64,30 +64,566 @@
     [
       "5507",
       "Two beloved phrases",
-      "Glorifying and praising Allah takes little effort and carries great weight.",
       "There are two words that are light on the tongue, heavy on the scale, and dear to the Most Merciful",
       "سُبْحَانَ اللهِ الْعَظِيمِ، سُبْحَانَ اللهِ وَبِحَمْدِهِ"
     ],
     [
+      "5346",
+      "Goodness is charity",
+      "Every act of goodness is charity",
+      "كُلُّ مَعْرُوفٍ صَدَقَةٌ"
+    ],
+    [
+      "4560",
+      "Intentions matter",
+      "Verily, the reward of deeds depends on the intentions, and each person will be rewarded according to what he intended",
+      "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى"
+    ],
+    [
+      "5351",
+      "True strength",
+      "The strong man is not the one who can overpower others; rather, the strong man is the one who controls himself when he is angry",
+      "لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ"
+    ],
+    [
+      "5913",
+      "Learn and teach the Qur’an",
+      "The best of you are those who learn the Qur’an and teach it",
+      "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ"
+    ],
+    [
+      "4717",
+      "Love for others",
+      "None of you believes until he loves for his brother what he loves for himself",
+      "لاَ يُؤْمِنُ أَحَدُكُمْ، حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ"
+    ],
+    [
+      "5496",
+      "The heart of worship",
+      "Supplication is worship",
+      "الدُّعَاءُ هُوَ الْعِبَادَةُ"
+    ],
+    [
+      "5796",
+      "The beauty of gentleness",
+      "Verily, lenience is not found in anything but it adorns it, and it is not removed from anything but it makes it defective",
+      "إِنَّ الرِّفْقَ لَا يَكُونُ فِي شَيْءٍ إِلَّا زَانَهُ، وَلَا يُنْزَعُ مِنْ شَيْءٍ إِلَّا شَانَهُ"
+    ],
+    [
+      "4302",
+      "Good after bad",
+      "Fear Allah wherever you are; follow a bad deed with a good deed and it will erase it; and treat people with good morals",
+      "اتَّقِ اللَّهَ حَيْثُمَا كُنْت، وَأَتْبِعْ السَّيِّئَةَ الْحَسَنَةَ تَمْحُهَا، وَخَالِقْ النَّاسَ بِخُلُقٍ حَسَنٍ"
+    ],
+    [
+      "5372",
+      "Keeping family ties",
+      "Whoever loves to have his sustenance expanded and his term of life prolonged should maintain his kinship ties",
+      "مَنْ أَحَبَّ أَنْ يُبْسَطَ لَهُ فِي رِزْقِهِ، وَيُنْسَأَ لَهُ فِي أَثَرِهِ، فَلْيَصِلْ رَحِمَهُ"
+    ],
+    [
+      "5516",
+      "A hundred times a day",
+      "Whoever says ‘subhān Allah wa bihamdih (glory be to Allah, and praise be to Him)’ one hundred times a day, his sins will be erased, even if they were as much as the foam of the sea",
+      "مَنْ قَالَ: سُبْحَانَ اللهِ وَبِحَمْدِهِ، فِي يَوْمٍ مِائَةَ مَرَّةٍ، حُطَّتْ خَطَايَاهُ وَإِنْ كَانَتْ مِثْلَ زَبَدِ الْبَحْرِ"
+    ],
+    [
+      "4704",
+      "A traveler in this world",
+      "Be in this world as if you are a stranger or a wayfarer",
+      "كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ أَوْ عَابِرُ سَبِيلٍ"
+    ],
+    [
+      "5437",
+      "Speak good or stay silent",
+      "Whoever believes in Allah and the Last Day should say what is good or keep silent",
+      "مَنْ كَانَ يُؤْمِنُ بِاللهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ"
+    ],
+    [
+      "4721",
+      "Trust in Allah",
+      "If only you rely upon Allah the way you should, He will provide for you as He provides for birds: They set out hungry in the morning and return with full bellies in the evening",
+      "لَو أَنَّكُمْ تَتَوَكَّلُونَ عَلَى اللهِ حَقَّ تَوَكُّلِهِ، لَرَزَقَكُمْ كَمَا يَرْزُقُ الطَّيْرَ، تَغْدُو خِمَاصًا وَتَرُوحُ بِطَانًا"
+    ],
+    [
+      "5344",
+      "Turning back to Allah",
+      "All human beings are sinners, and the best of the sinners are the frequent repenters",
+      "كلُّ بني آدم خَطَّاءٌ، وخيرُ الخَطَّائِينَ التوابون"
+    ],
+    [
       "66541",
       "Remember Allah often",
-      "The Prophet ﷺ encouraged keeping the remembrance of Allah constantly on the tongue.",
       "Keep your tongue moist with the remembrance of Allah",
       "لَا يَزَالُ لِسَانُكَ رَطْبًا مِنْ ذِكْرِ اللَّهِ"
     ],
     [
+      "5803",
+      "The best of you",
+      "Verily, the best of you are those who have the best manners",
+      "إِنَّ مِنْ خِيَارِكُمْ أَحْسَنَكُمْ أَخْلَاقًا"
+    ],
+    [
+      "4965",
+      "Kindness to neighbors",
+      "Jibrīl kept enjoining me regarding the good treatment of the neighbor to the extent that I thought he would inherit him",
+      "مَا زَالَ يُوصِينِي جِبْرِيلُ بِالْجَارِ، حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ"
+    ],
+    [
+      "6275",
+      "Reward for every letter",
+      "Whoever recites a letter from the Book of Allah will be credited with a good deed for it, and a good deed is multiplied tenfold",
+      "مَنْ قَرَأَ حَرْفًا مِنْ كِتَابِ اللهِ فَلَهُ بِهِ حَسَنَةٌ، وَالْحَسَنَةُ بِعَشْرِ أَمْثَالِهَا"
+    ],
+    [
+      "5354",
+      "Guiding others to good",
+      "Whoever guides to a good deed will get the same reward as the doer of that deed",
+      "مَنْ دَلَّ عَلَى خَيْرٍ فَلَهُ مِثْلُ أَجْرِ فَاعِلِهِ"
+    ],
+    [
+      "5382",
+      "Closest in prostration",
+      "The nearest a slave to his Lord is while he is prostrating, so increase supplication",
+      "أَقْرَبُ مَا يَكُونُ الْعَبْدُ مِنْ رَبِّهِ وَهُوَ سَاجِدٌ، فَأَكْثِرُوا الدُّعَاءَ"
+    ],
+    [
+      "5439",
+      "Mercy to people",
+      "Whoever does not show mercy to people, Allah Almighty does not show mercy to him",
+      "مَنْ لَا يَرْحَمِ النَّاسَ لَا يَرْحَمْهُ اللهُ عَزَّ وَجَلَّ"
+    ],
+    [
+      "4196",
+      "Fasting Ramadan with faith",
+      "Whoever fasts Ramadan, out of faith and in pursuit of reward, his past sins will be forgiven",
+      "مَنْ صَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ"
+    ],
+    [
+      "65255",
+      "Leaving what isn’t your concern",
+      "Part of a person's excellence in Islam is his leaving what does not concern him",
+      "مِنْ حُسْنِ إِسْلَامِ المَرْءِ تَرْكُهُ مَا لَا يَعْنِيهِ"
+    ],
+    [
+      "4204",
+      "Goodness through hardship",
+      "If Allah wills good for someone, He makes him suffer from afflictions",
+      "مَنْ يُرِدِ اللهُ بِهِ خَيْرًا يُصِبْ مِنْهُ"
+    ],
+    [
       "5348",
       "Small acts of kindness",
-      "Even greeting someone with a cheerful face is a good deed worth doing.",
       "Do not belittle any good deed, even if it be meeting your brother with a cheerful face",
       "لَا تَحْقِرَنَّ مِنَ الْمَعْرُوفِ شَيْئًا، وَلَوْ أَنْ تَلْقَى أَخَاكَ بِوَجْهٍ طَلْقٍ"
     ],
     [
+      "3567",
+      "The best dhikr",
+      "The best dhikr is lā ilāha illa Allah (there is no god but Allah), and the best supplication is Alhamdulillah (praise be to Allah)",
+      "أَفْضَلُ الذِّكْرِ: لَا إِلَهَ إِلَّا اللهُ، وَأَفْضَلُ الدُّعَاءِ: الْحَمْدُ لِلهِ"
+    ],
+    [
+      "4801",
+      "Relieving a hardship",
+      "Whoever relieves a believer from one of the hardships of this world, Allah will relieve him from one of the hardships of the Day of Judgment",
+      "مَنْ نَفَّسَ عَنْ مُؤْمِنٍ كُرْبَةً مِنْ كُرَبِ الدُّنْيَا نَفَّسَ اللهُ عَنْهُ كُرْبَةً مِنْ كُرَبِ يَوْمِ الْقِيَامَةِ"
+    ],
+    [
+      "5478",
+      "Modesty and faith",
+      "Modesty is part of faith",
+      "الْحَيَاءُ مِنَ الْإِيمَانِ"
+    ],
+    [
+      "3581",
+      "Paradise is near",
+      "Paradise is nearer to one of you than his shoelaces, and so is Hellfire",
+      "الْجَنَّةُ أَقْرَبُ إِلَى أَحَدِكُمْ مِنْ شِرَاكِ نَعْلِهِ، وَالنَّارُ مِثْلُ ذَلِكَ"
+    ],
+    [
+      "5518",
+      "Understanding the religion",
+      "When Allah intends good for someone, He grants him the understanding of the religion",
+      "مَنْ يُرِدِ اللهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ"
+    ],
+    [
+      "4709",
+      "Restraining anger",
+      "Do not get angry",
+      "لَا تَغْضَبْ"
+    ],
+    [
+      "5798",
+      "Gratitude for food and drink",
+      "Allah is pleased with one who eats some food and praises Him for it, or drinks some drink and praises Him for it",
+      "إِنَّ اللهَ لَيَرْضَى عَنِ الْعَبْدِ أَنْ يَأْكُلَ الْأَكْلَةَ فَيَحْمَدَهُ عَلَيْهَا، أَوْ يَشْرَبَ الشَّرْبَةَ فَيَحْمَدَهُ عَلَيْهَا"
+    ],
+    [
+      "8402",
+      "Remembrance at all times",
+      "The Prophet (may Allah's peace and blessings be upon him) used to remember Allah at all times",
+      "كَانَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَذْكُرُ اللهَ عَلَى كُلِّ أَحْيَانِهِ"
+    ],
+    [
+      "4308",
+      "Righteousness and sin",
+      "Righteousness is good morals, and sinfulness is what your heart is not at ease with, and you hate that people know about it",
+      "الْبِرُّ حُسْنُ الْخُلُقِ، وَالْإِثْمُ مَا حَاكَ فِي صَدْرِكَ، وَكَرِهْتَ أَنْ يَطَّلِعَ عَلَيْهِ النَّاسُ"
+    ],
+    [
+      "6460",
+      "Spending on family",
+      "If a man spends something on his family, seeking reward from Allah for it, it will be recorded for him as charity",
+      "إِذَا أَنْفَقَ الرَّجُلُ عَلَى أَهْلِهِ يَحْتَسِبُهَا فَهُوَ لَهُ صَدَقَةٌ"
+    ],
+    [
+      "10412",
+      "The last third of the night",
+      "Our Lord, Glorified and Exalted, descends every night to the lowest heaven when the last third of the night remains",
+      "يَنْزِلُ رَبُّنَا تَبَارَكَ وَتَعَالَى كُلَّ لَيْلَةٍ إِلَى السَّمَاءِ الدُّنْيَا حِينَ يَبْقَى ثُلُثُ اللَّيْلِ الْآخِرُ"
+    ],
+    [
+      "3716",
+      "Easygoing in trade",
+      "May Allah have mercy on a man who is lenient when he sells, when he buys, and when he asks for repayment of the debt",
+      "رَحِمَ اللهُ رَجُلًا سَمْحًا إِذَا بَاعَ، وَإِذَا اشْتَرَى، وَإِذَا اقْتَضَى"
+    ],
+    [
+      "4307",
+      "Contentment",
+      "Be indifferent to worldly life; Allah will love you, and be indifferent to what people have; people will love you",
+      "ازْهَدْ فِي الدُّنْيَا يُحِبُّكَ اللَّهُ، وَازْهَدْ فِيمَا عِنْدَ النَّاسِ يُحِبُّكَ النَّاسُ"
+    ],
+    [
+      "6208",
+      "Al-Baqarah at home",
+      "Do not turn your houses into graves. Indeed, Satan runs away from the house in which Surat al-Baqarah is recited",
+      "لَا تَجْعَلُوا بُيُوتَكُمْ مَقَابِرَ، إِنَّ الشَّيْطَانَ يَنْفِرُ مِنَ الْبَيْتِ الَّذِي تُقْرَأُ فِيهِ سُورَةُ الْبَقَرَةِ"
+    ],
+    [
+      "65104",
+      "Between the prostrations",
+      "The Prophet (may Allah's peace and blessings be upon him) used to say between the two prostrations: \"Rabbi ighfir li, rabbi ighfir li\" (My Lord, forgive me; my Lord, forgive me)",
+      "أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يَقُولُ بَيْنَ السَّجْدَتَيْنِ: رَبِّ اغْفِرْ لِي، رَبِّ اغْفِرْ لِي"
+    ],
+    [
+      "5799",
+      "The rank of good manners",
+      "Verily, a believer can attain, by his good manners, the rank of one who fasts and prays often",
+      "إنَّ المُؤْمِنَ ليُدرِكُ بِحُسْنِ خُلُقِهِ دَرَجَةَ الصَّائِمِ القَائِمِ"
+    ],
+    [
+      "4319",
+      "Kindness in all things",
+      "Verily, Allah has enjoined kindness in all things",
+      "إِنَّ اللهَ كَتَبَ الْإِحْسَانَ عَلَى كُلِّ شَيْءٍ"
+    ],
+    [
+      "5509",
+      "The honor of supplication",
+      "Nothing is more honorable in the sight of Allah Almighty than supplication",
+      "لَيْسَ شَيْءٌ أَكْرَمَ عَلَى اللهِ تَعَالَى مِنَ الدُّعَاءِ"
+    ],
+    [
+      "4564",
+      "Leave what you doubt",
+      "Leave what you doubt for what you do not doubt; indeed, truthfulness is tranquility, and lying is doubt",
+      "دَعْ مَا يَرِيبُكَ إِلَى مَا لاَ يَرِيبُكَ، فَإِنَّ الصِّدْقَ طُمَأْنِينَةٌ، وَإِنَّ الكَذِبَ رِيبَةٌ"
+    ],
+    [
+      "3017",
+      "Tell him you love him",
+      "When a man loves his brother, he should tell him that he loves him",
+      "إِذَا أَحَبَّ الرَّجُلُ أَخَاهُ فَلْيُخْبِرْهُ أَنَّهُ يُحِبُّهُ"
+    ],
+    [
+      "5435",
+      "Under Allah’s protection",
+      "Whoever performs the Fajr prayer is under the protection of Allah",
+      "مَنْ صَلَّى صَلَاةَ الصُّبْحِ فَهُوَ فِي ذِمَّةِ اللهِ"
+    ],
+    [
+      "5364",
+      "Speaking of the dead",
+      "Do not curse the dead, for they have reached the result of what they have done",
+      "لَا تَسُبُّوا الْأَمْوَاتَ، فَإِنَّهُمْ قَدْ أَفْضَوْا إِلَى مَا قَدَّمُوا"
+    ],
+    [
+      "5805",
+      "Spend on others",
+      "Allah said: 'O son of Adam, spend, and I will spend on you.'",
+      "قَالَ اللهُ: أَنْفِقْ يَا ابْنَ آدَمَ أُنْفِقْ عَلَيْكَ"
+    ],
+    [
+      "8265",
+      "The Prophet’s character",
+      "Indeed, the Prophet's character was the Qur’an",
+      "فَإِنَّ خُلُقَ نَبِيِّ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ كَانَ الْقُرْآنَ"
+    ],
+    [
+      "4191",
+      "Seeking knowledge",
+      "Whoever goes out to seek knowledge is in the cause of Allah until he returns",
+      "من خَرج في طلب العلم فهو في سَبِيلِ الله حتى يرجع"
+    ],
+    [
+      "65020",
+      "Renewing faith",
+      "Verily, faith wears out within one of you as a shirt becomes worn out; so, ask Allah to renew faith in your hearts",
+      "إِنَّ الْإِيمَانَ لَيَخْلَقُ فِي جَوْفِ أَحَدِكُمْ كَمَا يَخْلَقُ الثَّوْبُ الْخَلِقُ، فَاسْأَلُوا اللَّهَ أَنْ يُجَدِّدَ الْإِيمَانَ فِي قُلُوبِكُمْ"
+    ],
+    [
+      "4568",
+      "Charity for every joint",
+      "There is a charity to be given for each joint of the human body",
+      "كُلُّ سُلاَمَى مِنَ النَّاسِ عَلَيْهِ صَدَقَةٌ"
+    ],
+    [
+      "5514",
+      "Defending a brother’s honor",
+      "Whoever protects the honor of his brother in his absence, Allah will protect his face from the Fire on the Day of Judgment",
+      "مَنْ رَدَّ عَنْ عِرْضِ أَخِيهِ رَدَّ اللهُ عَنْ وَجْهِهِ النَّارَ يَوْمَ الْقِيَامَةِ"
+    ],
+    [
+      "6274",
+      "Two verses at night",
+      "Whoever recites the last two verses of Sūrat al-Baqarah at a night, they will suffice him",
+      "مَنْ قَرَأَ بِالْآيَتَيْنِ مِنْ آخِرِ سُورَةِ الْبَقَرَةِ فِي لَيْلَةٍ كَفَتَاهُ"
+    ],
+    [
+      "5545",
+      "Pious and inconspicuous",
+      "Verily, Allah loves the servant who is pious, free of wants, and inconspicuous",
+      "إِنَّ اللهَ يُحِبُّ الْعَبْدَ التَّقِيَّ الْغَنِيَّ الْخَفِيَّ"
+    ],
+    [
+      "4810",
+      "Oppression is forbidden",
+      "O My slaves, I have made oppression forbidden for Myself, and I have made it forbidden amongst you, so do not oppress one another",
+      "يَا عِبَادِي إِنِّي حَرَّمْتُ الظُّلْمَ عَلَى نَفْسِي، وَجَعَلْتُهُ بَيْنَكُمْ مُحَرَّمًا، فَلَا تَظَالَمُوا"
+    ],
+    [
+      "3553",
+      "Reward in illness and travel",
+      "If a person falls ill or travels, he shall be credited with whatever good deeds he used to perform while being at home and in good health",
+      "إِذَا مَرِضَ الْعَبْدُ أَوْ سَافَرَ كُتِبَ لَهُ مِثْلُ مَا كَانَ يَعْمَلُ مُقِيمًا صَحِيحًا"
+    ],
+    [
+      "65004",
+      "Purity and praise",
+      "Purity is half of faith, al-hamdulillāh (praise be to Allah) fills the Scale, and subhān Allah wa al-hamdulillāh (glory and praise be to Allah) fills what is between the heavens and the earth",
+      "الطُّهُورُ شَطْرُ الْإِيمَانِ، وَالْحَمْدُ لِلهِ تَمْلَأُ الْمِيزَانَ، وَسُبْحَانَ اللهِ وَالْحَمْدُ لِلهِ تَمْلَآنِ -أَوْ تَمْلَأُ- مَا بَيْنَ السَّمَاوَاتِ وَالْأَرْضِ"
+    ],
+    [
+      "5792",
+      "Best to their womenfolk",
+      "The most perfect believer in terms of his faith is the one who has the most excellent manners, and the best of you are those who are best to their womenfolk",
+      "أَكْمَلُ الْمُؤْمِنِينَ إِيمَانًا أَحْسَنُهُمْ خُلُقًا، وَخَيْرُكُمْ خَيْرُكُمْ لِنِسَائِهِمْ"
+    ],
+    [
+      "4559",
+      "A sense of shame",
+      "Verily, some of what reached people from the speech of the early prophets: If you feel no shame, then do whatever you wish",
+      "إِنَّ مِمَّا أَدْرَكَ النَّاسُ مِنْ كَلاَمِ النُّبُوَّةِ الأُولَى: إِذَا لَمْ تَسْتَحْيِ فَاصْنَعْ مَا شِئْتَ"
+    ],
+    [
+      "5657",
+      "Seeing Allah",
+      "You will see your Lord as you see this moon, you will not have any difficulty in seeing Him",
+      "إِنَّكُمْ سَتَرَوْنَ رَبَّكُمْ كَمَا تَرَوْنَ هَذَا الْقَمَرَ، لَا تُضَامُونَ فِي رُؤْيَتِهِ"
+    ],
+    [
+      "4186",
+      "Easing a debt",
+      "Whoever gives respite to an insolvent person or remits part of his debt, Allah will shade him on the Day of Judgment in the shade of His Throne, on a day when there will be no shade but His shade",
+      "مَنْ أَنْظَرَ مُعْسِرًا، أَوْ وَضَعَ لَهُ، أَظَلَّهُ اللهُ يَوْمَ الْقِيَامَةِ تَحْتَ ظِلِّ عَرْشِهِ يَوْمَ لَا ظِلَّ إِلَّا ظِلُّهُ"
+    ],
+    [
+      "3588",
+      "The tooth-stick",
+      "The tooth-stick purifies the mouth and pleases the Lord",
+      "السِّوَاكُ مَطْهَرَةٌ لِلْفَمِ، مَرْضَاةٌ لِلرَّبِّ"
+    ],
+    [
+      "4309",
+      "Sincerity",
+      "Religion is sincerity",
+      "الدِّينُ النَّصِيحَةُ"
+    ],
+    [
+      "3732",
+      "Frequent prostration",
+      "Make frequent prostrations to Allah, for you do not make a single prostration to Allah except that Allah raises you one degree therewith and remits one sin from you therewith",
+      "عَلَيْكَ بِكَثْرَةِ السُّجُودِ لِلَّهِ، فَإِنَّكَ لَا تَسْجُدُ لِلَّهِ سَجْدَةً، إِلَّا رَفَعَكَ اللهُ بِهَا دَرَجَةً، وَحَطَّ عَنْكَ بِهَا خَطِيئَةً"
+    ],
+    [
+      "5367",
+      "Severing family ties",
+      "The one who severs the ties of kinship will not enter Paradise",
+      "لَا يَدْخُلُ الْجَنَّةَ قَاطِعُ رَحِمٍ"
+    ],
+    [
+      "65055",
+      "Reciting aloud and quietly",
+      "He who recites the Qur’an openly is like he who gives charity openly, and he who recites the Qur’an secretly is like he who gives charity secretly",
+      "الجاهِرُ بالقرآن كالجاهِرِ بالصَّدَقَةِ، والمُسِرُّ بالقرآن كالمُسِرِّ بالصَّدَقَة"
+    ],
+    [
+      "5811",
+      "Respite for the oppressor",
+      "Verily, Allah gives respite to the oppressor, but when He seizes him, He does not release him",
+      "إِنَّ اللهَ لَيُمْلِي لِلظَّالِمِ، حَتَّى إِذَا أَخَذَهُ لَمْ يُفْلِتْهُ"
+    ],
+    [
+      "3339",
+      "Content in trials",
+      "The greater the tribulation, the greater the reward. When Allah loves people, He tests them. So whoever who is content, for him is content; and whoever is discontent, for him is discontent",
+      "إن عظم الجزاء مع عظم البلاء، وإن الله تعالى إذا أحب قوما ابتلاهم؛ فمن رضي فله الرضى، ومن سخط فله السخط"
+    ],
+    [
+      "58120",
+      "Table manners",
+      "O boy, mention Allah's name, eat with your right hand, and eat from what is nearer to you",
+      "يَا غُلَامُ، سَمِّ اللهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ"
+    ],
+    [
+      "4202",
+      "The Night of Decree",
+      "Whoever performs Qiyām (night prayer) in the Night of Decree, out of faith and in pursuit of reward, his past sins will be forgiven",
+      "مَنْ يَقُمْ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ"
+    ],
+    [
+      "5474",
+      "Avoid quarreling",
+      "The most hated person in the sight of Allah is the most quarrelsome person",
+      "إِنَّ أَبْغَضَ الرِّجَالِ إِلَى اللهِ الْأَلَدُّ الْخَصِمُ"
+    ],
+    [
+      "65015",
+      "No good deed is lost",
+      "Allah does not wrong a believer in a good deed; he will be given on account of it in this world and will be rewarded for it in the Hereafter",
+      "إِنَّ اللهَ لَا يَظْلِمُ مُؤْمِنًا حَسَنَةً، يُعْطَى بِهَا فِي الدُّنْيَا وَيُجْزَى بِهَا فِي الْآخِرَةِ"
+    ],
+    [
+      "5907",
+      "Keep reviewing the Qur’an",
+      "Keep on reciting this Qur'an, for by the One in Whose Hand my soul is, the Qur'an slips away from memory faster than camels escaping their tying ropes",
+      "تَعَاهَدُوا هَذَا الْقُرْآنَ، فَوَالَّذِي نَفْسُ مُحَمَّدٍ بِيَدِهِ لَهُوَ أَشَدُّ تَفَلُّتًا مِنَ الْإِبِلِ فِي عُقُلِهَا"
+    ],
+    [
+      "3414",
+      "Sincere words of faith",
+      "The happiest of people to receive my intercession on the Day of Judgment is the one who says, 'there is no god but Allah' sincerely from his heart or his soul",
+      "أَسْعَدُ النَّاسِ بِشَفَاعَتِي يَوْمَ الْقِيَامَةِ، مَنْ قَالَ لَا إِلَهَ إِلَّا اللهُ خَالِصًا مِنْ قَلْبِهِ أَوْ نَفْسِهِ"
+    ],
+    [
+      "6180",
+      "The best in morals",
+      "The Messenger of Allah (may Allah's peace and blessings be upon him) was the best of people in terms of morals",
+      "كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَحْسَنَ النَّاسِ خُلُقًا"
+    ],
+    [
+      "4711",
+      "No harm",
+      "There should be no harm or reciprocal harm. Whoever causes harm, Allah harms him, and whoever makes things difficult, Allah makes things difficult for him",
+      "لَا ضَرَرَ وَلَا ضِرَارَ، مَنْ ضَارَّ ضَرَّهُ اللَّهُ، وَمَنْ شَاقَّ شَقَّ اللَّهُ عَلَيْهِ"
+    ],
+    [
+      "2753",
+      "‘Umrah in Ramadan",
+      "Perform ‘Umrah when Ramadan comes, for ‘Umrah in it is equivalent to Hajj",
+      "فَإِذَا جَاءَ رَمَضَانُ فَاعْتَمِرِي، فَإِنَّ عُمْرَةً فِيهِ تَعْدِلُ حَجَّةً"
+    ],
+    [
+      "3475",
+      "Guarding the tongue",
+      "Whoever gives me a guarantee to safeguard what is between his jaws and what is between his legs, I will guarantee him Paradise",
+      "مَنْ يَضْمَنْ لِي مَا بَيْنَ لَحْيَيْهِ وَمَا بَيْنَ رِجْلَيْهِ أَضْمَنْ لَهُ الْجَنَّةَ"
+    ],
+    [
+      "65054",
+      "Rank with the Qur’an",
+      "It will be said to the one devoted to the Qur’an: Read, ascend, and recite with deliberation as you used to recite in the world. Your rank will be at the last verse you recite",
+      "يقالُ لصاحبِ القرآن: اقرَأ وارتَقِ، ورتِّل كما كُنْتَ ترتِّل في الدُنيا، فإن منزِلَكَ عندَ آخرِ آية تقرؤها"
+    ],
+    [
+      "4216",
+      "Mistakes and forgetfulness",
+      "Allah has pardoned for me the mistakes and forgetfulness of my Ummah, and what they were coerced into doing",
+      "إنَّ اللَّهَ تَجَاوَزَ لِي عَنْ أُمَّتِي الخَطَأَ وَالنِّسْيَانَ وَمَا اسْتُكْرِهُوا عَلَيْهِ"
+    ],
+    [
+      "5368",
+      "Avoid talebearing",
+      "A scandalmonger will not enter Paradise",
+      "لَا يَدْخُلُ الْجَنَّةَ قَتَّاتٌ"
+    ],
+    [
+      "6263",
+      "Perfecting ablution",
+      "Whoever performs ablution perfectly, his sins will come out from his body, to the extent that it will come out from under his nails",
+      "مَنْ تَوَضَّأَ فَأَحْسَنَ الْوُضُوءَ خَرَجَتْ خَطَايَاهُ مِنْ جَسَدِهِ حَتَّى تَخْرُجَ مِنْ تَحْتِ أَظْفَارِهِ"
+    ],
+    [
+      "3753",
+      "Overlooking a debt",
+      "There was a man who used to give loans to people. He would say to his servant: ‘When you come to an insolvent person, overlook his debt; perhaps Allah would overlook our sins.’",
+      "كان رجلٌ يُدَايِنُ الناسَ، فكان يقول لفتاه: إذا أتيتَ مُعسِرًا فتجاوز عنه، لعل اللهَ يَتجاوزُ عنا"
+    ],
+    [
+      "65039",
+      "Everything is decreed",
+      "Everything is decreed, even incapacity and capacity, or capacity and incapacity",
+      "كُلُّ شَيْءٍ بِقَدَرٍ، حَتَّى الْعَجْزِ وَالْكَيْسِ، أَوِ الْكَيْسِ وَالْعَجْزِ"
+    ],
+    [
+      "3591",
+      "Prayer to prayer",
+      "The five (daily) prayers, Friday prayer to the next Friday prayer, and Ramadan to the next Ramadan are expiation of the sins committed between them, so long as major sins are avoided",
+      "الصَّلَوَاتُ الْخَمْسُ، وَالْجُمُعَةُ إِلَى الْجُمُعَةِ، وَرَمَضَانُ إِلَى رَمَضَانَ، مُكَفِّرَاتٌ مَا بَيْنَهُنَّ إِذَا اجْتَنَبَ الْكَبَائِرَ"
+    ],
+    [
+      "4947",
+      "Who will enter Paradise",
+      "Everyone of my Ummah will enter Paradise except those who refuse",
+      "كُلُّ أُمَّتِي يَدْخُلُونَ الْجَنَّةَ إِلَّا مَنْ أَبَى"
+    ],
+    [
+      "65017",
+      "Taking Allah’s concessions",
+      "Allah loves that His dispensations be taken as He loves that His obligations be observed",
+      "إِنَّ اللَّهَ يُحِبُّ أَنْ تُؤْتَى رُخَصُهُ، كَمَا يُحِبُّ أَنْ تُؤْتَى عَزَائِمُهُ"
+    ],
+    [
+      "3702",
+      "Paths to Paradise and Hellfire",
+      "Hellfire is surrounded by lusts, and Paradise is surrounded by adversities",
+      "حُجِبَتِ النَّارُ بِالشَّهَوَاتِ، وَحُجِبَتِ الْجَنَّةُ بِالْمَكَارِهِ"
+    ],
+    [
       "5866",
       "Make things easy",
-      "The Prophet ﷺ encouraged making things easier for people and giving them good news.",
       "Make matters easy and do not make them difficult",
       "يَسِّرُوا وَلَا تُعَسِّرُوا، وَبَشِّرُوا وَلَا تُنَفِّرُوا"
+    ],
+    [
+      "5794",
+      "A righteous wife",
+      "The world is but an enjoyment and the best of worldly enjoyments is a righteous woman",
+      "الدُّنْيَا مَتَاعٌ، وَخَيْرُ مَتَاعِ الدُّنْيَا الْمَرْأَةُ الصَّالِحَةُ"
+    ],
+    [
+      "8350",
+      "A tree in Paradise",
+      "Verily, in Paradise, there is a tree that the rider of a lean, swift horse would travel for a hundred years without reaching its end",
+      "إِنَّ فِي الْجَنَّةِ شَجَرَةً يَسِيرُ الرَّاكِبُ الْجَوَادَ الْمُضَمَّرَ السَّرِيعَ مِائَةَ عَامٍ مَا يَقْطَعُهَا"
+    ],
+    [
+      "3418",
+      "Worshipping Allah alone",
+      "Whoever meets Allah without associating partners with Him will enter Paradise, and whoever meets Him while associating partners with Him will enter Hellfire",
+      "مَنْ لَقِيَ اللهَ لَا يُشْرِكُ بِهِ شَيْئًا دَخَلَ الْجَنَّةَ، وَمَنْ لَقِيَهُ يُشْرِكُ بِهِ دَخَلَ النَّارَ"
     ]
   ],
   "languages": [

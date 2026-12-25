@@ -35,7 +35,7 @@ struct Goal {
 struct Content {
     phrases: [[String; 3]; 5],
     goals: Vec<Goal>,
-    readings: [[String; 5]; 4],
+    readings: Vec<[String; 4]>,
     languages: Vec<(String, String)>,
     menu: Value,
 }
@@ -305,7 +305,7 @@ impl App {
         true
     }
 
-    fn reading(&self) -> &[String; 5] {
+    fn reading(&self) -> &[String; 4] {
         &self.content.readings[self.day.rem_euclid(self.content.readings.len() as i64) as usize]
     }
 

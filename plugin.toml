@@ -6,7 +6,7 @@ run = ["./dhikr-companion.exe"]
 mode = "live"
 page_size = [560, 480]
 description = "A saved tasbih counter and a daily reading from HadeethEnc."
-version = "2.0.0"
+version = "2.0.1"
 
 [taskbar]
 preview_width = 320

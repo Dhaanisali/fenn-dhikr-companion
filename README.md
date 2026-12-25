@@ -5,7 +5,7 @@
 <p align="center">
   Count dhikr and read a daily hadith from Fenn's notch and taskbar.
   <br>
-  <b>v2.0.0 · Native Rust · x64 Windows</b>
+  <b>v2.0.1 · Native Rust · x64 Windows</b>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 - **Keep your place.** Counts are saved separately for five dhikr phrases. Each phrase shows its Arabic wording and English meaning.
 - **Choose your pace.** Set a goal of 33, 99, or 100, count without a limit, or follow a guided 33–33–34 round. Undo an accidental tap or reset a count.
 - **Count from anywhere.** Use the notch, taskbar, or a global shortcut. Change the shortcut and toggle taskbar visibility in the plugin's settings.
-- **Read a daily hadith.** See the original Arabic with one of ten translation options from HadeethEnc. Cached readings and bundled excerpts are available offline.
+- **Read a daily hadith.** A pool of 94 hadith runs for three months before any repeats. See the original Arabic with one of ten translation options from HadeethEnc. Cached readings and bundled excerpts are available offline.
 - **See the Hijri date.** The footer shows the local Hijri date and either the Ramadan countdown or the current day of Ramadan.
 
 ## A quick look
@@ -54,7 +54,7 @@ cargo build --release --locked
 node tests/protocol.cjs
 ```
 
-The release executable is at `target/release/dhikr-companion.exe`. The protocol test checks state migration, the guided round, undo, Fenn views, translations navigation, and saved settings. The optional `node tests/windows-live.cjs` check uses live HTTPS and temporarily registers test shortcuts. Node.js is used for development checks.
+The release executable is at `target/release/dhikr-companion.exe`. The protocol test checks the hadith rotation, state migration, the guided round, undo, Fenn views, translations navigation, and saved settings. The optional `node tests/windows-live.cjs` check uses live HTTPS and temporarily registers test shortcuts. Node.js is used for development checks.
 
 | File | Role |
 | --- | --- |
@@ -69,5 +69,7 @@ The release executable is at `target/release/dhikr-companion.exe`. The protocol 
 ## Credits
 
 Made by **Dhaanis Ali**.
+
+Hadith text and translations are quoted from [HadeethEnc.com](https://hadeethenc.com), retrieved 25 December 2026.
 
 [Fenn plugin docs](https://fenn.click/docs) · [HadeethEnc](https://hadeethenc.com/en/home) · [MyTasbih](https://mytasbih.com/)

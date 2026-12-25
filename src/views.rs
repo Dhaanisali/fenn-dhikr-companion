@@ -382,7 +382,7 @@ impl App {
     }
 
     fn reading_card(&self, full: bool) -> Value {
-        let [_, title, _, excerpt, arabic_excerpt] = self.reading();
+        let [_, title, excerpt, arabic_excerpt] = self.reading();
         let arabic = full.then(|| self.cached("ar")).flatten();
         let translation = full.then(|| self.cached(&self.state.language)).flatten();
         let pending = full
@@ -626,7 +626,7 @@ impl App {
 
     pub fn views(&self) -> Vec<Value> {
         let c = self.counter();
-        let [_, title, _, excerpt, arabic] = self.reading();
+        let [_, title, excerpt, arabic] = self.reading();
         let contents = match self.page {
             "settings" => self.settings(),
             "reading" => vec![

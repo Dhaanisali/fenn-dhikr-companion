@@ -23,7 +23,7 @@ dependencies = [
 
 [[package]]
 name = "dhikr-companion"
-version = "2.0.0"
+version = "2.0.1"
 dependencies = [
  "icu_calendar",
  "serde",
